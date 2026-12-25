@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scroll-driven 3D starter</title>
+<link rel="icon" href="data:,">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { font: 1.1rem/1.5 system-ui, sans-serif; color: #17303a; background: #cfe0dd; }
+  .page { min-height: 70vh; display: grid; place-content: center; padding: 2rem; max-width: 60ch; margin: auto; }
+  h1, h2 { font-size: clamp(2rem, 5vw, 4rem); line-height: 1; letter-spacing: -.02em; }
+
+  /* main.js sets the height of #story. No ancestor may have overflow: hidden. */
+  #stage { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: clip; }
+  #stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  .caption { position: absolute; left: clamp(1.2rem, 5vw, 5rem); bottom: 8%; visibility: hidden; opacity: 0; }
+  .caption h2 { max-width: 9ch; }
+  .caption p { max-width: 26ch; margin-top: .7rem; }
+  #message { position: absolute; top: 1rem; left: 1rem; }
+  #message:empty { display: none; }
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<header class="page"><h1>Ordinary content above</h1></header>
+
+<section id="story">
+  <div id="stage">
+    <canvas aria-hidden="true"></canvas>
+    <!-- data-from / data-to are shot numbers, matching the lists in main.js -->
+    <div class="caption" data-from="0" data-to="0.7"><h2>The whole thing</h2><p>Start wide so people know what they are looking at.</p></div>
+    <div class="caption" data-from="1" data-to="1.7"><h2>Low and close</h2><p>A wide lens near the ground makes it feel large.</p></div>
+    <div class="caption" data-from="2" data-to="2.7"><h2>What is inside</h2><p>The model's own animation plays as you scroll.</p></div>
+    <div class="caption" data-from="3" data-to="4"><h2>One last look</h2><p>Finish calm, with room for a button.</p></div>
+    <p id="message" role="status"></p>
+  </div>
+</section>
+
+<footer class="page"><p>Ordinary content below.</p></footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>

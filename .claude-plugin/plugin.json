@@ -1,0 +1,8 @@
+{
+  "name": "scroll-driven-3d",
+  "description": "Plan, build and debug web pages where scrolling drives a 3D scene: a model that turns or comes apart, a camera that flies, a GLB animation scrubbed by scroll.",
+  "version": "1.0.0",
+  "author": { "name": "Scroll-driven 3D contributors" },
+  "license": "MIT",
+  "keywords": ["3d", "threejs", "webgl", "scroll", "scrollytelling", "glb", "react-three-fiber", "gsap"]
+}

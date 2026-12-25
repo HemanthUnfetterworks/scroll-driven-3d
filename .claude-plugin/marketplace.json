@@ -1,0 +1,15 @@
+{
+  "$schema": "https://code.claude.com/schemas/marketplace.json",
+  "name": "scroll-driven-3d",
+  "description": "Web pages where scrolling drives a 3D scene.",
+  "owner": { "name": "Scroll-driven 3D contributors" },
+  "plugins": [
+    {
+      "name": "scroll-driven-3d",
+      "source": "./",
+      "description": "Plan, build and debug web pages where scrolling drives a 3D scene.",
+      "license": "MIT",
+      "keywords": ["3d", "threejs", "webgl", "scroll", "scrollytelling"]
+    }
+  ]
+}
