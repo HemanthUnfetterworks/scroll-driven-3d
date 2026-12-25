@@ -2,11 +2,11 @@
 
 **Make a 3D model turn, fly or come apart as people scroll.**
 
-A skill for AI coding tools. It teaches them to plan, build and debug web pages where the scroll position drives a three.js scene, and gives them a small starter to build on.
+A free, open source skill for Claude Code, Codex, Gemini CLI and other AI coding tools. It teaches them to plan, build and debug web pages where the scroll position drives a three.js scene, and gives them a small starter to build on.
 
 ![A phone turns, comes apart and goes back together as the page scrolls](docs/preview.jpg)
 
-These pictures are the example in [`examples/phone`](examples/phone), built with the skill's own scroll code. See it live on [unfetterworks.com/skills](https://unfetterworks.com/skills#scroll-3d).
+These pictures are the example in [`examples/phone`](examples/phone), built with the skill's own scroll code. [See it live](https://unfetterworks.com/skills#scroll-3d), or read [more about it](https://unfetterworks.com/skills/scroll-driven-3d).
 
 ## Install
 
